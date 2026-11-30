@@ -238,6 +238,9 @@ test_recipe_contract() {
 	test -f "${ROOT}/guest/10-flannel.conflist" \
 		|| fail "missing guest/10-flannel.conflist"
 	assert_contains '"type": "flannel"' "${ROOT}/guest/10-flannel.conflist"
+	# Multus' flannel delegate in DPF uses this name. Another name gives the
+	# pods before Multus their own IPAM pool, which reuses the later pods' IPs.
+	assert_contains '"name": "default-cni-network"' "${ROOT}/guest/10-flannel.conflist"
 	assert_contains '10-flannel.conflist:/etc/cni/net.d' "${ROOT}/customize-disk.sh"
 	assert_contains '/etc/cni/net.d/10-flannel.conflist' "${ROOT}/verify-guest.sh"
 
