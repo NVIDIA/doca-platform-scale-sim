@@ -10,7 +10,7 @@ builds.
 | Component | Version | License | Location |
 | --- | --- | --- | --- |
 | [KubeVirt](https://github.com/kubevirt/kubevirt) `VirtualMachine` and `VirtualMachineInstance` CRDs | v1.9.0 | Apache-2.0 | `config/kubevirt-crds/`, used by envtest only |
-| [kube-flannel](https://github.com/flannel-io/flannel) default CNI configuration | - | Apache-2.0 | `images/simfleet-node/guest/10-flannel.conflist` |
+| [kube-flannel](https://github.com/flannel-io/flannel) default CNI configuration, adapted | - | Apache-2.0 | `images/simfleet-node/guest/10-flannel.conflist` |
 | [kind](https://github.com/kubernetes-sigs/kind) node image entrypoint, adapted | - | Apache-2.0 | `images/simfleet-node/guest/container-entrypoint.sh` |
 
 ## Controller image

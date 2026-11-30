@@ -169,6 +169,11 @@ allocation and may overwrite that conflist. The baked file keeps kubelet
 Ready when the Flannel DaemonSet copies `/opt/cni/bin/flannel` but skips
 installing the conflist.
 
+The conflist is named `default-cni-network`, like the flannel delegate in
+DPF's Multus configuration. host-local IPAM keeps one pool per network name.
+Pods that start before Multus writes its configuration then share the pool
+with the pods after, instead of a second pool handing out the same IPs.
+
 ## Node container image
 
 `Dockerfile.container` builds the same guest as a privileged-Pod image,
