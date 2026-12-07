@@ -7,7 +7,7 @@ toolchain go1.26.11
 require (
 	github.com/go-logr/logr v1.4.4
 	github.com/nvidia/doca-platform v0.1.0-latest-stable.0.20261127020049-2f942cb40e34
-	github.com/onsi/ginkgo/v2 v2.34.0
+	github.com/onsi/ginkgo/v2 v2.35.0
 	github.com/onsi/gomega v1.44.0
 	github.com/spf13/pflag v1.1.0
 	golang.org/x/mod v0.43.0
